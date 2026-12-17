@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180" role="img" aria-labelledby="title">
+  <title id="title">SIMPLIFICADA</title>
+  <rect width="600" height="180" fill="#fff"/>
+  <g fill="none" stroke="#0b4b84" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="24" y="35" width="64" height="96" rx="9"/>
+    <path d="M42 59h28M42 77h28M42 95h13"/>
+    <path d="m59 116 13 12 24-28" stroke="#087451"/>
+  </g>
+  <text x="120" y="104" fill="#0b4b84" font-family="Arial, Helvetica, sans-serif" font-size="55" font-weight="700" letter-spacing="1">SIMPLIFICADA</text>
+  <path d="M122 123h420" stroke="#087451" stroke-width="5" stroke-linecap="round"/>
+</svg>

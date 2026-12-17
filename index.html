@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="description" content="Encontre e acesse serviços da Prefeitura Municipal do Paulista, PE, em um só lugar." />
+    <meta property="og:title" content="Portal do Paulista | Serviços da Prefeitura do Paulista" />
+    <meta property="og:description" content="Acesso rápido aos serviços da Prefeitura Municipal do Paulista, PE." />
+    <meta property="og:type" content="website" />
+    <title>Portal do Paulista | Serviços da Prefeitura do Paulista</title>
+    <script>
+      try {
+        const theme = localStorage.getItem('app-paulista-theme') === 'dark' ? 'dark' : 'light';
+        document.documentElement.dataset.theme = theme;
+        document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#051121' : '#ffffff';
+      } catch {
+        document.documentElement.dataset.theme = 'light';
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

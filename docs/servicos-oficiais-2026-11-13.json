@@ -1,0 +1,145 @@
+{
+  "source": "https://paulista.pe.gov.br/",
+  "collectedAt": "2026-11-13",
+  "sourceSha256": "c988c7265dd156583fd1cf04337448af6dda49c489d32296b1ffeaaf2406e58e",
+  "notes": [
+    "Categorias são controles de abas/accordion, sem href próprio; url permanece null.",
+    "Portal da Transparência usa o destino do card mobile; o card desktop tem o mesmo nome apontando para /e-sic. Ambos foram encontrados no HTML oficial.",
+    "Servidor foi excluído conforme escopo solicitado.",
+    "Portal de Licitações e Contratos pertence às duas categorias e é cadastrado uma única vez."
+  ],
+  "categories": [
+    {
+      "id": "cidadao",
+      "name": "Cidadão",
+      "url": null,
+      "sourceSelector": "details#e-n-accordion-item-1810",
+      "services": [
+        {
+          "name": "IPTU - 2026",
+          "url": "https://paulista.tributosmunicipais.com.br/gestor/views/publico/portaldocontribuinte/index.xhtml"
+        },
+        {
+          "name": "Nota Fiscal Eletrônica",
+          "url": "https://paulista.giss.com.br/#/"
+        },
+        {
+          "name": "Recurso Multa - Radar",
+          "url": "https://processos-radar.serpro.gov.br/cidadao/home"
+        },
+        {
+          "name": "Consulta Multa/Boleto",
+          "url": "https://radar.serpro.gov.br/main.html#/cidadao"
+        },
+        {
+          "name": "Portal da Transparência",
+          "url": "https://transparencia.paulista.pe.gov.br/app/pe/paulista/1"
+        },
+        {
+          "name": "Portal de Licitações e Contratos",
+          "url": "https://transparencia.paulista.pe.gov.br/app/pe/paulista/1/portal-de-licitacoes-e-contratos"
+        },
+        {
+          "name": "E-sic",
+          "url": "https://transparencia.paulista.pe.gov.br/app/pe/paulista/1/e-sic"
+        },
+        {
+          "name": "Monitora Paulista",
+          "url": "https://monitora.paulista.pe.gov.br/"
+        },
+        {
+          "name": "Consulta Fácil",
+          "url": "https://consultafacil.paulista.pe.gov.br"
+        },
+        {
+          "name": "Portal APROVA",
+          "url": "https://portal.aprova.com.br/paulistape"
+        },
+        {
+          "name": "Sistema APROVA",
+          "url": "https://paulista.aprova.com.br/home"
+        },
+        {
+          "name": "Suporte Sistema Aprova",
+          "url": "https://aprova.suporte.paulista.pe.gov.br/"
+        },
+        {
+          "name": "Ouvidoria",
+          "url": "https://transparencia.paulista.pe.gov.br/app/pe/paulista/1/informacoes-ouvidoria-municipal"
+        },
+        {
+          "name": "Capacita Paulista",
+          "url": "https://capacita.paulista.pe.gov.br/"
+        },
+        {
+          "name": "Chamamento Público",
+          "url": "https://paulista.pe.gov.br/chamamento-publico/"
+        },
+        {
+          "name": "Simplificadas Paulista",
+          "url": "https://simplificadas.paulista.pe.gov.br/"
+        },
+        {
+          "name": "Cartão estacionamento PCD e Idosos",
+          "url": "https://paulista.aprova.com.br/processo/criar/6a441cc2a1656de1b5fcdb3b"
+        }
+      ]
+    },
+    {
+      "id": "empresas",
+      "name": "Empresas",
+      "url": null,
+      "sourceSelector": "details#e-n-accordion-item-1812",
+      "services": [
+        {
+          "name": "Emitir NFS-e",
+          "url": "https://paulista.giss.com.br/portal/home#/login-portal?pageRedirect=emitir-nfs"
+        },
+        {
+          "name": "Consultar NFS-e",
+          "url": "https://paulista.giss.com.br/portal/home#/login-portal?pageRedirect=consultar-nfs"
+        },
+        {
+          "name": "Declarar serviços comprados",
+          "url": "https://paulista.giss.com.br/portal/home#/login-portal?pageRedirect=declarar-servicos-comprados"
+        },
+        {
+          "name": "Consultar serviços comprados",
+          "url": "https://paulista.giss.com.br/portal/home#/login-portal?pageRedirect=consultar-servicos-comprados"
+        },
+        {
+          "name": "Apurar ISSQN",
+          "url": "https://paulista.giss.com.br/portal/home#/login-portal?pageRedirect=apurar-issqn"
+        },
+        {
+          "name": "Consultar apuração de ISSQN",
+          "url": "https://paulista.giss.com.br/portal/home#/login-portal?pageRedirect=consultar-issqn"
+        },
+        {
+          "name": "Emitir 2ª via de DAM",
+          "url": "https://paulista.giss.com.br/portal/home#/login-portal?pageRedirect=emitir-2-via-dam"
+        },
+        {
+          "name": "Emitir DAM Avulsa",
+          "url": "https://paulista.giss.com.br/portal/home#/login-portal?pageRedirect=emitir-dam-avulsa"
+        },
+        {
+          "name": "Vincular empresa do município",
+          "url": "https://paulista.giss.com.br/#/login?redirectUrl=L2NhZGFzdHJvLXVzdWFyaW8vZGFkb3MtZW1wcmVzYQ%3D%3D"
+        },
+        {
+          "name": "Cadastrar empresa fora do município",
+          "url": "https://paulista.giss.com.br/#/login?redirectUrl=L2NhZGFzdHJvLXVzdWFyaW8vZGFkb3MtZW1wcmVzYS1uYW8tZXN0YWJlbGVjaWRh"
+        },
+        {
+          "name": "Emitir Nota Avulsa",
+          "url": "https://paulista.giss.com.br/portal/home#/login-portal?pageRedirect=emitir-nfa"
+        },
+        {
+          "name": "Portal de Licitações e Contratos",
+          "url": "https://transparencia.paulista.pe.gov.br/app/pe/paulista/1/portal-de-licitacoes-e-contratos"
+        }
+      ]
+    }
+  ]
+}

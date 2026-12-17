@@ -1,0 +1,770 @@
+{
+  "services": [
+    {
+      "id": "iptu-2026",
+      "name": "IPTU - 2026",
+      "url": "https://paulista.tributosmunicipais.com.br/gestor/views/publico/portaldocontribuinte/publico/imobiliario/iptuetaxas.xhtml",
+      "categories": [
+        "Cidadão"
+      ],
+      "category": "Cidadão",
+      "description": "",
+      "iconName": "Building2",
+      "active": true,
+      "popular": true,
+      "urlExterna": true
+    },
+    {
+      "id": "nota-fiscal-eletronica",
+      "name": "Nota Fiscal Eletrônica",
+      "url": "https://paulista.giss.com.br/#/",
+      "categories": [
+        "Cidadão"
+      ],
+      "category": "Cidadão",
+      "description": "",
+      "iconName": "Building2",
+      "active": true,
+      "popular": true,
+      "urlExterna": true
+    },
+    {
+      "id": "recurso-multa-radar",
+      "name": "Recurso Multa - Radar",
+      "url": "https://processos-radar.serpro.gov.br/cidadao/home",
+      "categories": [
+        "Cidadão"
+      ],
+      "category": "Cidadão",
+      "description": "",
+      "iconName": "Building2",
+      "active": true,
+      "popular": true,
+      "urlExterna": true
+    },
+    {
+      "id": "consulta-multa-boleto",
+      "name": "Consulta Multa/Boleto",
+      "url": "https://radar.serpro.gov.br/main.html#/cidadao",
+      "categories": [
+        "Cidadão"
+      ],
+      "category": "Cidadão",
+      "description": "",
+      "iconName": "Building2",
+      "active": true,
+      "popular": true,
+      "urlExterna": true
+    },
+    {
+      "id": "portal-da-transparencia",
+      "name": "Portal da Transparência",
+      "url": "https://transparencia.paulista.pe.gov.br/app/pe/paulista/1",
+      "categories": [
+        "Cidadão"
+      ],
+      "category": "Cidadão",
+      "description": "",
+      "iconName": "Building2",
+      "active": true,
+      "popular": true,
+      "urlExterna": true
+    },
+    {
+      "id": "portal-de-licitacoes-e-contratos",
+      "name": "Portal de Licitações e Contratos",
+      "url": "https://transparencia.paulista.pe.gov.br/app/pe/paulista/1/portal-de-licitacoes-e-contratos",
+      "categories": [
+        "Cidadão",
+        "Empresas"
+      ],
+      "category": "Cidadão",
+      "description": "",
+      "iconName": "Building2",
+      "active": true,
+      "popular": true,
+      "urlExterna": true
+    },
+    {
+      "id": "e-sic",
+      "name": "E-sic",
+      "url": "https://transparencia.paulista.pe.gov.br/app/pe/paulista/1/e-sic",
+      "categories": [
+        "Cidadão"
+      ],
+      "category": "Cidadão",
+      "description": "",
+      "iconName": "Building2",
+      "active": true,
+      "popular": true,
+      "urlExterna": true
+    },
+    {
+      "id": "monitora-paulista",
+      "name": "Monitora Paulista",
+      "url": "https://monitora.paulista.pe.gov.br/",
+      "categories": [
+        "Cidadão"
+      ],
+      "category": "Cidadão",
+      "description": "",
+      "iconName": "Building2",
+      "active": true,
+      "popular": true,
+      "urlExterna": true
+    },
+    {
+      "id": "mapa-cultural",
+      "name": "Mapa Cultural",
+      "url": "https://mapacultural.paulista.pe.gov.br/",
+      "categories": [
+        "Cidadão"
+      ],
+      "category": "Cidadão",
+      "description": "",
+      "iconName": "BookOpen",
+      "active": true,
+      "popular": true,
+      "urlExterna": true
+    },
+    {
+      "id": "consulta-facil",
+      "name": "Consulta Fácil",
+      "url": "https://consultafacil.paulista.pe.gov.br",
+      "categories": [
+        "Cidadão"
+      ],
+      "category": "Cidadão",
+      "description": "",
+      "iconName": "Stethoscope",
+      "active": true,
+      "popular": true,
+      "urlExterna": true,
+      "image": "/images/services/consulta-facil.png",
+      "imageAlt": "Logotipo Consulta Fácil Paulista",
+      "imageFit": "contain"
+    },
+    {
+      "id": "ouvidoria",
+      "name": "Ouvidoria",
+      "url": "https://transparencia.paulista.pe.gov.br/app/pe/paulista/1/informacoes-ouvidoria-municipal",
+      "categories": [
+        "Cidadão"
+      ],
+      "category": "Cidadão",
+      "description": "",
+      "iconName": "Building2",
+      "active": true,
+      "popular": true,
+      "urlExterna": true
+    },
+    {
+      "id": "capacita-paulista",
+      "name": "Capacita Paulista",
+      "url": "https://capacita.paulista.pe.gov.br/",
+      "categories": [
+        "Cidadão"
+      ],
+      "category": "Cidadão",
+      "description": "",
+      "iconName": "GraduationCap",
+      "active": true,
+      "popular": true,
+      "urlExterna": true,
+      "image": "/images/capacita-computador.png",
+      "imageMobile": "/images/mobile-capacita.png",
+      "imageAlt": "Logotipo Capacita Paulista",
+      "imageFit": "cover"
+    },
+    {
+      "id": "chamamento-publico",
+      "name": "Chamamento Público",
+      "url": "https://paulista.pe.gov.br/chamamento-publico/",
+      "categories": [
+        "Cidadão"
+      ],
+      "category": "Cidadão",
+      "description": "",
+      "iconName": "Building2",
+      "active": true,
+      "popular": true,
+      "urlExterna": true
+    },
+    {
+      "id": "simplificadas-paulista",
+      "name": "Simplificadas Paulista",
+      "url": "https://simplificadas.paulista.pe.gov.br/",
+      "categories": [
+        "Cidadão"
+      ],
+      "category": "Cidadão",
+      "description": "",
+      "iconName": "Building2",
+      "active": true,
+      "popular": true,
+      "urlExterna": true,
+      "image": "/images/pc-paulista.png",
+      "imageMobile": "/images/mobile-paulista.png",
+      "imageAlt": "Prefeitura Municipal do Paulista",
+      "imageFit": "cover",
+      "whiteBackground": true
+    },
+    {
+      "id": "cartao-estacionamento-pcd-e-idosos",
+      "name": "Cartão estacionamento PCD e Idosos",
+      "url": "https://paulista.aprova.com.br/processo/criar/6a441cc2a1656de1b5fcdb3b",
+      "categories": [
+        "Cidadão"
+      ],
+      "category": "Cidadão",
+      "description": "",
+      "iconName": "Building2",
+      "active": true,
+      "popular": true,
+      "urlExterna": true
+    },
+    {
+      "id": "emitir-nfs-e",
+      "name": "Emitir NFS-e",
+      "url": "https://paulista.giss.com.br/portal/home#/login-portal?pageRedirect=emitir-nfs",
+      "categories": [
+        "Empresas"
+      ],
+      "category": "Empresas",
+      "description": "",
+      "iconName": "Building2",
+      "active": true,
+      "popular": true,
+      "urlExterna": true
+    },
+    {
+      "id": "consultar-nfs-e",
+      "name": "Consultar NFS-e",
+      "url": "https://paulista.giss.com.br/portal/home#/login-portal?pageRedirect=consultar-nfs",
+      "categories": [
+        "Empresas"
+      ],
+      "category": "Empresas",
+      "description": "",
+      "iconName": "Building2",
+      "active": true,
+      "popular": true,
+      "urlExterna": true
+    },
+    {
+      "id": "declarar-servicos-comprados",
+      "name": "Declarar serviços comprados",
+      "url": "https://paulista.giss.com.br/portal/home#/login-portal?pageRedirect=declarar-servicos-comprados",
+      "categories": [
+        "Empresas"
+      ],
+      "category": "Empresas",
+      "description": "",
+      "iconName": "Building2",
+      "active": true,
+      "popular": true,
+      "urlExterna": true
+    },
+    {
+      "id": "consultar-servicos-comprados",
+      "name": "Consultar serviços comprados",
+      "url": "https://paulista.giss.com.br/portal/home#/login-portal?pageRedirect=consultar-servicos-comprados",
+      "categories": [
+        "Empresas"
+      ],
+      "category": "Empresas",
+      "description": "",
+      "iconName": "Building2",
+      "active": true,
+      "popular": true,
+      "urlExterna": true
+    },
+    {
+      "id": "apurar-issqn",
+      "name": "Apurar ISSQN",
+      "url": "https://paulista.giss.com.br/portal/home#/login-portal?pageRedirect=apurar-issqn",
+      "categories": [
+        "Empresas"
+      ],
+      "category": "Empresas",
+      "description": "",
+      "iconName": "Building2",
+      "active": true,
+      "popular": true,
+      "urlExterna": true
+    },
+    {
+      "id": "consultar-apuracao-de-issqn",
+      "name": "Consultar apuração de ISSQN",
+      "url": "https://paulista.giss.com.br/portal/home#/login-portal?pageRedirect=consultar-issqn",
+      "categories": [
+        "Empresas"
+      ],
+      "category": "Empresas",
+      "description": "",
+      "iconName": "Building2",
+      "active": true,
+      "popular": true,
+      "urlExterna": true
+    },
+    {
+      "id": "emitir-2a-via-de-dam",
+      "name": "Emitir 2ª via de DAM",
+      "url": "https://paulista.giss.com.br/portal/home#/login-portal?pageRedirect=emitir-2-via-dam",
+      "categories": [
+        "Empresas"
+      ],
+      "category": "Empresas",
+      "description": "",
+      "iconName": "Building2",
+      "active": true,
+      "popular": true,
+      "urlExterna": true
+    },
+    {
+      "id": "emitir-dam-avulsa",
+      "name": "Emitir DAM Avulsa",
+      "url": "https://paulista.giss.com.br/portal/home#/login-portal?pageRedirect=emitir-dam-avulsa",
+      "categories": [
+        "Empresas"
+      ],
+      "category": "Empresas",
+      "description": "",
+      "iconName": "Building2",
+      "active": true,
+      "popular": true,
+      "urlExterna": true
+    },
+    {
+      "id": "vincular-empresa-do-municipio",
+      "name": "Vincular empresa do município",
+      "url": "https://paulista.giss.com.br/#/login?redirectUrl=L2NhZGFzdHJvLXVzdWFyaW8vZGFkb3MtZW1wcmVzYQ%3D%3D",
+      "categories": [
+        "Empresas"
+      ],
+      "category": "Empresas",
+      "description": "",
+      "iconName": "Building2",
+      "active": true,
+      "popular": true,
+      "urlExterna": true
+    },
+    {
+      "id": "cadastrar-empresa-fora-do-municipio",
+      "name": "Cadastrar empresa fora do município",
+      "url": "https://paulista.giss.com.br/#/login?redirectUrl=L2NhZGFzdHJvLXVzdWFyaW8vZGFkb3MtZW1wcmVzYS1uYW8tZXN0YWJlbGVjaWRh",
+      "categories": [
+        "Empresas"
+      ],
+      "category": "Empresas",
+      "description": "",
+      "iconName": "Building2",
+      "active": true,
+      "popular": true,
+      "urlExterna": true
+    },
+    {
+      "id": "emitir-nota-avulsa",
+      "name": "Emitir Nota Avulsa",
+      "url": "https://paulista.giss.com.br/portal/home#/login-portal?pageRedirect=emitir-nfa",
+      "categories": [
+        "Empresas"
+      ],
+      "category": "Empresas",
+      "description": "",
+      "iconName": "Building2",
+      "active": true,
+      "popular": true,
+      "urlExterna": true
+    },
+    {
+      "id": "portal-aprova",
+      "name": "Portal APROVA",
+      "url": "https://portal.aprova.com.br/paulistape",
+      "categories": [
+        "Cidadão"
+      ],
+      "category": "Cidadão",
+      "description": "",
+      "iconName": "FileCheck2",
+      "active": true,
+      "popular": true,
+      "urlExterna": true,
+      "provider": "aprova"
+    },
+    {
+      "id": "sistema-aprova",
+      "name": "Sistema APROVA",
+      "url": "https://paulista.aprova.com.br/home",
+      "categories": [
+        "Cidadão"
+      ],
+      "category": "Cidadão",
+      "description": "",
+      "iconName": "Laptop",
+      "active": true,
+      "popular": true,
+      "urlExterna": true,
+      "provider": "aprova"
+    },
+    {
+      "id": "aprova-alvara-para-realizacao-de-eventos",
+      "name": "Alvará para Realização de Eventos",
+      "url": "http://paulista.aprova.com.br/processo/criar/67a669f59847fb0008f5f1fa",
+      "categories": [
+        "Cidadão",
+        "Empresas"
+      ],
+      "category": "Cidadão",
+      "department": "Secretaria de Desenvolvimento Urbano",
+      "provider": "aprova",
+      "description": "",
+      "image": "/images/Aprova.png",
+      "imageAlt": "Aprova",
+      "iconName": "FileCheck2",
+      "urlExterna": true,
+      "active": true,
+      "popular": true
+    },
+    {
+      "id": "aprova-aprovacao-de-projeto",
+      "name": "Aprovação de Projeto",
+      "url": "https://paulista.aprova.com.br/processo/criar/676eb9d1283120000865bb9b",
+      "categories": [
+        "Cidadão",
+        "Empresas"
+      ],
+      "category": "Cidadão",
+      "department": "Secretaria de Desenvolvimento Urbano",
+      "provider": "aprova",
+      "description": "",
+      "image": "/images/Aprova.png",
+      "imageAlt": "Aprova",
+      "iconName": "FileCheck2",
+      "urlExterna": true,
+      "active": true,
+      "popular": true
+    },
+    {
+      "id": "aprova-aprovacao-do-projeto-de-parcelamento-do-solo",
+      "name": "Aprovação do Projeto de Parcelamento do Solo",
+      "url": "https://paulista.aprova.com.br/processo/criar/67d1fb7386755d0008f5714a",
+      "categories": [
+        "Cidadão",
+        "Empresas"
+      ],
+      "category": "Cidadão",
+      "department": "Secretaria de Desenvolvimento Urbano",
+      "provider": "aprova",
+      "description": "",
+      "image": "/images/Aprova.png",
+      "imageAlt": "Aprova",
+      "iconName": "FileCheck2",
+      "urlExterna": true,
+      "active": true,
+      "popular": true
+    },
+    {
+      "id": "aprova-autorizacao-ambiental",
+      "name": "Autorização Ambiental",
+      "url": "https://paulista.aprova.com.br/home",
+      "categories": [
+        "Cidadão",
+        "Empresas"
+      ],
+      "category": "Cidadão",
+      "department": "Secretaria de Meio Ambiente",
+      "provider": "aprova",
+      "description": "",
+      "image": "/images/Aprova.png",
+      "imageAlt": "Aprova",
+      "iconName": "FileCheck2",
+      "urlExterna": true,
+      "active": true,
+      "popular": true
+    },
+    {
+      "id": "aprova-autorizacao-para-instalacao-de-estacao-de-transmissora-de-radiocomunicacao-etr",
+      "name": "Autorização para instalação de Estação de Transmissora de Radiocomunicação - ETR",
+      "url": "https://paulista.aprova.com.br/processo/criar/690ba1ca0e86c4a9d54c119c",
+      "categories": [
+        "Cidadão",
+        "Empresas"
+      ],
+      "category": "Cidadão",
+      "department": "Secretaria de Desenvolvimento Urbano",
+      "provider": "aprova",
+      "description": "",
+      "image": "/images/Aprova.png",
+      "imageAlt": "Aprova",
+      "iconName": "FileCheck2",
+      "urlExterna": true,
+      "active": true,
+      "popular": true
+    },
+    {
+      "id": "aprova-baixa-de-debitos",
+      "name": "Baixa de Débitos",
+      "url": "https://paulista.aprova.com.br/home",
+      "categories": [
+        "Cidadão",
+        "Empresas"
+      ],
+      "category": "Cidadão",
+      "department": "Secretaria de Finanças",
+      "provider": "aprova",
+      "description": "",
+      "image": "/images/Aprova.png",
+      "imageAlt": "Aprova",
+      "iconName": "FileCheck2",
+      "urlExterna": true,
+      "active": true,
+      "popular": true
+    },
+    {
+      "id": "aprova-baixa-de-debitos-por-prescricao",
+      "name": "Baixa de Débitos por Prescrição",
+      "url": "https://paulista.aprova.com.br/home",
+      "categories": [
+        "Cidadão",
+        "Empresas"
+      ],
+      "category": "Cidadão",
+      "department": "Secretaria de Finanças",
+      "provider": "aprova",
+      "description": "",
+      "image": "/images/Aprova.png",
+      "imageAlt": "Aprova",
+      "iconName": "FileCheck2",
+      "urlExterna": true,
+      "active": true,
+      "popular": true
+    },
+    {
+      "id": "aprova-baixa-de-inscricao-mercantil",
+      "name": "Baixa de Inscrição Mercantil",
+      "url": "https://paulista.aprova.com.br/home",
+      "categories": [
+        "Cidadão",
+        "Empresas"
+      ],
+      "category": "Cidadão",
+      "department": "Secretaria de Finanças",
+      "provider": "aprova",
+      "description": "",
+      "image": "/images/Aprova.png",
+      "imageAlt": "Aprova",
+      "iconName": "FileCheck2",
+      "urlExterna": true,
+      "active": true,
+      "popular": true
+    },
+    {
+      "id": "aprova-cadastramento-de-motoristas-do-transporte-complementar",
+      "name": "Cadastramento de Motoristas do Transporte Complementar",
+      "url": "https://paulista.aprova.com.br/home",
+      "categories": [
+        "Cidadão",
+        "Empresas"
+      ],
+      "category": "Cidadão",
+      "department": "Secretaria de Segurança Cidadã, Mobilidade e Defesa Civil",
+      "provider": "aprova",
+      "description": "",
+      "image": "/images/Aprova.png",
+      "imageAlt": "Aprova",
+      "iconName": "FileCheck2",
+      "urlExterna": true,
+      "active": true,
+      "popular": true
+    }
+  ],
+  "news": [
+    {
+      "title": "Ação do Agosto Lilás leva conscientização e orientação sobre combate à violência para o CAPS Tereza Noronha, no Janga",
+      "summary": "A Prefeitura do Paulista, por meio da Secretaria Executiva da Mulher, realizou, nesta terça-feira (25), mais uma ação da campanha do Agosto Lilás. Desta vez, a ação levou uma palestra, seguida de uma roda de conversa, ao Centro de Atenção Psicossocial (CAPS) Tereza Noronha, localizado no bairro do Janga. A palestra enfatizou o combate à",
+      "category": "Mulher",
+      "date": "2026-08-26",
+      "url": "https://paulista.pe.gov.br/acao-do-agosto-lilas-leva-conscientizacao-e-orientacao-sobre-combate-a-violencia-para-o-caps-tereza-noronha-no-janga/",
+      "image": "/images/news/33086.jpeg",
+      "alt": "Ação do Agosto Lilás leva conscientização e orientação sobre combate à violência para o CAPS Tereza Noronha, no Janga",
+      "active": true,
+      "id": "33086"
+    },
+    {
+      "id": "33076",
+      "title": "Paulista avança na inclusão com implantação do projeto Praia Sem Barreiras",
+      "summary": "Por Joily Santos A Prefeitura do Paulista, através da Secretaria de Desenvolvimento Social, Política sobre Drogas e Juventude, por meio da Superintendência dos Direitos Humanos e da Diretoria da Pessoa com Deficiência, juntamente com a Secretaria de Segurança Cidadã, Mobilidade e Defesa Civil em conjunto com a Secretaria de Infraestrutura e representantes da Empresa de",
+      "image": "/images/news/33076.jpeg",
+      "alt": "Paulista avança na inclusão com implantação do projeto Praia Sem Barreiras",
+      "category": "Desenvolvimento Social",
+      "date": "2026-08-25",
+      "url": "https://paulista.pe.gov.br/paulista-avanca-na-inclusao-com-implantacao-do-projeto-praia-sem-barreiras/",
+      "active": true
+    },
+    {
+      "id": "33073",
+      "title": "Paulista abre inscrições para o Programa Família Acolhedora",
+      "summary": "Por Guilherme Vinicius A Prefeitura do Paulista está com inscrições abertas para pessoas interessadas em integrar o Serviço de Acolhimento em Família Acolhedora (SFA) do município, iniciativa da Secretaria de Desenvolvimento Social, Políticas sobre Drogas, Direitos Humanos e Juventude que oferece acolhimento temporário a crianças e adolescentes afastados do convívio familiar por determinação judicial.",
+      "image": "/images/news/33073.png",
+      "alt": "Paulista abre inscrições para o Programa Família Acolhedora",
+      "category": "Desenvolvimento Social",
+      "date": "2026-08-25",
+      "url": "https://paulista.pe.gov.br/paulista-abre-inscricoes-para-o-programa-familia-acolhedora/",
+      "active": true
+    },
+    {
+      "id": "33052",
+      "title": "Centro POP Dona Aderita atende 423 pessoas e amplia proteção à população em situação de rua no Paulista",
+      "summary": "Por Guilherme Vinicius Há mais de oito meses em funcionamento, o Centro de Referência Especializado para População em Situação de Rua (Centro POP) Dona Aderita já realizou atendimento a 423 pessoas em situação de rua no município do Paulista. O equipamento, localizado na Rua Severino Silva Lundgren, nº 2073, no Centro, em frente ao",
+      "image": "/images/news/33052.jpeg",
+      "alt": "Centro POP Dona Aderita atende 423 pessoas e amplia proteção à população em situação de rua no Paulista",
+      "category": "Desenvolvimento Social",
+      "date": "2026-08-25",
+      "url": "https://paulista.pe.gov.br/centro-pop-dona-aderita-atende-423-pessoas-e-amplia-protecao-a-populacao-em-situacao-de-rua-no-paulista/",
+      "active": true
+    },
+    {
+      "id": "33042",
+      "title": "Dia D do PROPAZ nas Escolas fortalece cultura de paz na Escola Municipal Miguel Arraes, no Janga",
+      "summary": "Com o objetivo de fortalecer a cultura de paz, a convivência respeitosa e o diálogo no ambiente escolar, a Prefeitura do Paulista, por meio da Secretaria de Educação e Esportes (SEEPA), realizou, nesta sexta-feira (21), mais uma edição do Dia D – PROPAZ nas Escolas. A ação aconteceu na Escola Municipal Miguel Arraes, no bairro",
+      "image": "/images/news/33042.jpg",
+      "alt": "Dia D do PROPAZ nas Escolas fortalece cultura de paz na Escola Municipal Miguel Arraes, no Janga",
+      "category": "Educação",
+      "date": "2026-08-24",
+      "url": "https://paulista.pe.gov.br/dia-d-do-propaz-nas-escolas-fortalece-cultura-de-paz-na-escola-municipal-miguel-arraes-no-janga/",
+      "active": true
+    },
+    {
+      "id": "33027",
+      "title": "Paulista abre inscrições para processo eleitoral suplementar do Conselho Municipal de Inclusão da Pessoa com Deficiência",
+      "summary": "Foram abertas, nesta segunda-feira (24), as inscrições para o processo eleitoral suplementar para os candidatos que irão representar a sociedade civil no Conselho Municipal de Inclusão da Pessoa com Deficiência da Cidade do Paulista (COMID) para o biênio 2026-2028. De acordo com informações do COMID, as inscrições podem ser realizadas até a próxima sexta-feira (28),",
+      "image": "/images/news/33027.jpeg",
+      "alt": "Paulista abre inscrições para processo eleitoral suplementar do Conselho Municipal de Inclusão da Pessoa com Deficiência",
+      "category": "Desenvolvimento Social",
+      "date": "2026-08-24",
+      "url": "https://paulista.pe.gov.br/paulista-abre-inscricoes-para-processo-eleitoral-suplementar-do-conselho-municipal-de-inclusao-da-pessoa-com-deficiencia/",
+      "active": true
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Natal Magico Paulista",
+      "description": "O Natal continua em Paulista, e hoje tem mais uma apresentação especial esperando por você!\n\nAs crianças do Baile do Menino Deus vão encantar o público com uma linda Cantata Natalina, na Praça Aníbal Fernandes, em Jardim Paulista Baixo, a partir das 19h30.\n\nChama a família, reúne a turma e vem viver esse momento de encanto e emoção com a gente!",
+      "category": "Cultura",
+      "type": "event",
+      "date": "2026-12-15",
+      "url": "https://www.instagram.com/p/Dg-OUH1Mqaa/",
+      "image": "/uploads/238a8a27-5a1f-4468-98d6-fd6a8c274b88.png",
+      "action": "Saiba mais",
+      "imageOnly": true,
+      "active": true,
+      "endDate": "",
+      "time": "19:00",
+      "endTime": "",
+      "place": "",
+      "address": "",
+      "free": true,
+      "id": "42f6990d-fe0c-42cf-85a7-d6d482f5de9a"
+    },
+    {
+      "title": "Pesquisa de Satisfação da Prefeitura do Paulista",
+      "description": "Compartilhe sua opinião e ajude a melhorar os serviços da nossa cidade.",
+      "category": "Sua voz participa",
+      "type": "campaign",
+      "date": "",
+      "url": "https://pdscontroladoria.paulista.pe.gov.br/",
+      "image": "/images/highlights/destaque-3.jpeg",
+      "action": "Participar da pesquisa",
+      "imageOnly": true,
+      "active": true,
+      "id": "pesquisa-satisfacao"
+    },
+    {
+      "id": "mutirao-negociacao",
+      "title": "Mutirão de negociação de dívidas com a Neoenergia",
+      "category": "Cidadania",
+      "description": "Consulte a publicação e confira os detalhes da iniciativa.",
+      "action": "Consultar a publicação",
+      "image": "/images/highlights/destaque-1.jpeg",
+      "url": "https://www.instagram.com/p/DalBy2Slg6W/?img_index=2",
+      "active": true,
+      "type": "campaign"
+    },
+    {
+      "id": "unidade-odontologica",
+      "title": "Nova unidade odontológica móvel de Paulista",
+      "category": "Saúde mais perto",
+      "description": "Conheça a unidade móvel de atendimento odontológico do município.",
+      "action": "Conhecer a iniciativa",
+      "image": "/images/highlights/destaque-2.png",
+      "url": "https://www.instagram.com/p/DalBy2Slg6W/?img_index=2",
+      "active": true,
+      "type": "campaign"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cidadao",
+      "name": "Cidadão",
+      "url": null
+    },
+    {
+      "id": "empresas",
+      "name": "Empresas",
+      "url": null
+    }
+  ],
+  "hero": {
+    "desktop": "/uploads/215a6eba-adb9-46a0-b2db-000ae45f28fd.jpg",
+    "mobile": "/uploads/215a6eba-adb9-46a0-b2db-000ae45f28fd.jpg",
+    "desktopAlt": "aaaaaa",
+    "mobileAlt": "aaaaaa",
+    "url": "https://terra.com.br",
+    "carouselEnabled": true,
+    "slides": [
+      {
+        "id": "banner-1",
+        "desktop": "/uploads/215a6eba-adb9-46a0-b2db-000ae45f28fd.jpg",
+        "mobile": "/uploads/215a6eba-adb9-46a0-b2db-000ae45f28fd.jpg",
+        "desktopAlt": "aaaaaa",
+        "mobileAlt": "aaaaaa",
+        "url": "https://terra.com.br"
+      },
+      {
+        "id": "c1c28d92-23ab-40b9-b504-8a0515cc2555",
+        "desktop": "/uploads/cfa050bc-0acb-4e14-895f-a61681231592.png",
+        "mobile": "/uploads/f831662d-6d7b-41c7-8df1-bb8248d435cb.png",
+        "desktopAlt": "",
+        "mobileAlt": "",
+        "url": "https://google.com.br"
+      }
+    ]
+  },
+  "catalogRevision": "official-cidadao-empresas-2026-11-13",
+  "departments": [
+    {
+      "id": "desenvolvimento-urbano",
+      "name": "Secretaria de Desenvolvimento Urbano",
+      "url": "https://paulista.pe.gov.br/secretaria-de-desenvolvimento-urbano-e-meio-ambiente/"
+    },
+    {
+      "id": "meio-ambiente",
+      "name": "Secretaria de Meio Ambiente",
+      "url": "https://paulista.pe.gov.br/secretaria-municipal-do-meio-ambiente/"
+    },
+    {
+      "id": "financas",
+      "name": "Secretaria de Finanças",
+      "url": "https://paulista.pe.gov.br/secretaria-de-financas/"
+    },
+    {
+      "id": "seguranca-mobilidade-defesa-civil",
+      "name": "Secretaria de Segurança Cidadã, Mobilidade e Defesa Civil",
+      "url": "https://paulista.pe.gov.br/secretaria-de-seguranca-cidada-e-mobilidade/"
+    }
+  ],
+  "presentationRevision": "aprova-secretarias-v1-2026-11-13",
+  "serviceLinksRevision": "service-links-2026-12-10",
+  "aprovaCardsRevision": "aprova-name-only-2026-12-11"
+}
